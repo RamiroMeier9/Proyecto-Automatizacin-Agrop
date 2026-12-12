@@ -523,35 +523,6 @@
       "volume": 9.0
     },
     {
-      "as_of": "2026-12-01T00:00:00",
-      "ask": null,
-      "bid": null,
-      "currency": "USD",
-      "ingestion_method": "api",
-      "instrument_type": "future",
-      "last": 195.0,
-      "market_id": "A3",
-      "maturity_date": "2027-12-31",
-      "metadata": {
-        "high": 195.0,
-        "low": 195.0,
-        "maturity_date_precision": "contract_month_end_proxy",
-        "open": 195.0,
-        "previous_settlement": 194.5,
-        "trades": 2,
-        "variation_pct": 0.257069
-      },
-      "open_interest": 8.0,
-      "option_type": "",
-      "settlement": 195.0,
-      "source_url": "https://marketdata.mae.com.ar/",
-      "strike": null,
-      "symbol": "MAI.ROS/DIC27",
-      "underlying": "MAI.ROS",
-      "unit": "USD/t",
-      "volume": 5.0
-    },
-    {
       "as_of": "2026-12-03T00:00:00",
       "ask": null,
       "bid": null,
@@ -695,35 +666,6 @@
       "underlying": "MAI.ROS/ABR27",
       "unit": "USD/t",
       "volume": 5.0
-    },
-    {
-      "as_of": "2026-12-01T00:00:00",
-      "ask": null,
-      "bid": null,
-      "currency": "USD",
-      "ingestion_method": "api",
-      "instrument_type": "option",
-      "last": 10.2,
-      "market_id": "A3",
-      "maturity_date": "2027-04-30",
-      "metadata": {
-        "high": 10.2,
-        "low": 10.2,
-        "maturity_date_precision": "contract_month_end_proxy",
-        "open": 10.2,
-        "previous_settlement": 10.620011,
-        "trades": 1,
-        "variation_pct": 4.089676
-      },
-      "open_interest": 190.0,
-      "option_type": "put",
-      "settlement": 11.054335,
-      "source_url": "https://marketdata.mae.com.ar/",
-      "strike": 192.0,
-      "symbol": "MAI.ROS/ABR27 192 P",
-      "underlying": "MAI.ROS/ABR27",
-      "unit": "USD/t",
-      "volume": 3.0
     },
     {
       "as_of": "2026-12-02T00:00:00",
@@ -929,35 +871,6 @@
       "volume": 17.0
     },
     {
-      "as_of": "2026-12-01T00:00:00",
-      "ask": null,
-      "bid": null,
-      "currency": "USD",
-      "ingestion_method": "api",
-      "instrument_type": "option",
-      "last": 1.2,
-      "market_id": "A3",
-      "maturity_date": "2027-07-31",
-      "metadata": {
-        "high": 1.2,
-        "low": 1.2,
-        "maturity_date_precision": "contract_month_end_proxy",
-        "open": 1.2,
-        "previous_settlement": 1.171501,
-        "trades": 1,
-        "variation_pct": 3.90132
-      },
-      "open_interest": 9.0,
-      "option_type": "put",
-      "settlement": 1.217205,
-      "source_url": "https://marketdata.mae.com.ar/",
-      "strike": 164.0,
-      "symbol": "MAI.ROS/JUL27 164 P",
-      "underlying": "MAI.ROS/JUL27",
-      "unit": "USD/t",
-      "volume": 5.0
-    },
-    {
       "as_of": "2026-12-03T00:00:00",
       "ask": null,
       "bid": null,
@@ -1014,35 +927,6 @@
       "underlying": "MAI.ROS/JUL27",
       "unit": "USD/t",
       "volume": 10.0
-    },
-    {
-      "as_of": "2026-12-01T00:00:00",
-      "ask": null,
-      "bid": null,
-      "currency": "USD",
-      "ingestion_method": "api",
-      "instrument_type": "option",
-      "last": 4.1,
-      "market_id": "A3",
-      "maturity_date": "2027-07-31",
-      "metadata": {
-        "high": 4.1,
-        "low": 4.0,
-        "maturity_date_precision": "contract_month_end_proxy",
-        "open": 4.0,
-        "previous_settlement": 3.896853,
-        "trades": 2,
-        "variation_pct": 3.237407
-      },
-      "open_interest": 65.0,
-      "option_type": "put",
-      "settlement": 4.02301,
-      "source_url": "https://marketdata.mae.com.ar/",
-      "strike": 176.0,
-      "symbol": "MAI.ROS/JUL27 176 P",
-      "underlying": "MAI.ROS/JUL27",
-      "unit": "USD/t",
-      "volume": 19.0
     },
     {
       "as_of": "2026-12-10T00:00:00",
@@ -1828,35 +1712,6 @@
       "volume": 10.0
     },
     {
-      "as_of": "2026-12-01T00:00:00",
-      "ask": null,
-      "bid": null,
-      "currency": "USD",
-      "ingestion_method": "api",
-      "instrument_type": "option",
-      "last": 4.0,
-      "market_id": "A3",
-      "maturity_date": "2027-07-31",
-      "metadata": {
-        "high": 4.0,
-        "low": 4.0,
-        "maturity_date_precision": "contract_month_end_proxy",
-        "open": 4.0,
-        "previous_settlement": 4.612103,
-        "trades": 1,
-        "variation_pct": -13.376501
-      },
-      "open_interest": 64.0,
-      "option_type": "put",
-      "settlement": 3.995165,
-      "source_url": "https://marketdata.mae.com.ar/",
-      "strike": 336.0,
-      "symbol": "SOJ.ROS/JUL27 336 P",
-      "underlying": "SOJ.ROS/JUL27",
-      "unit": "USD/t",
-      "volume": 4.0
-    },
-    {
       "as_of": "2026-12-03T00:00:00",
       "ask": null,
       "bid": null,
@@ -1942,35 +1797,6 @@
       "underlying": "SOJ.ROS/JUL27",
       "unit": "USD/t",
       "volume": 10.0
-    },
-    {
-      "as_of": "2026-12-01T00:00:00",
-      "ask": null,
-      "bid": null,
-      "currency": "USD",
-      "ingestion_method": "api",
-      "instrument_type": "option",
-      "last": 7.4,
-      "market_id": "A3",
-      "maturity_date": "2027-07-31",
-      "metadata": {
-        "high": 7.4,
-        "low": 7.4,
-        "maturity_date_precision": "contract_month_end_proxy",
-        "open": 7.4,
-        "previous_settlement": 6.304569,
-        "trades": 1,
-        "variation_pct": 14.463257
-      },
-      "open_interest": 50.0,
-      "option_type": "call",
-      "settlement": 7.216415,
-      "source_url": "https://marketdata.mae.com.ar/",
-      "strike": 364.0,
-      "symbol": "SOJ.ROS/JUL27 364 C",
-      "underlying": "SOJ.ROS/JUL27",
-      "unit": "USD/t",
-      "volume": 3.0
     },
     {
       "as_of": "2026-12-09T00:00:00",
@@ -2435,35 +2261,6 @@
       "underlying": "SOJ.ROS/MAY27",
       "unit": "USD/t",
       "volume": 3.0
-    },
-    {
-      "as_of": "2026-12-01T00:00:00",
-      "ask": null,
-      "bid": null,
-      "currency": "USD",
-      "ingestion_method": "api",
-      "instrument_type": "option",
-      "last": 3.9,
-      "market_id": "A3",
-      "maturity_date": "2027-05-31",
-      "metadata": {
-        "high": 4.0,
-        "low": 3.8,
-        "maturity_date_precision": "contract_month_end_proxy",
-        "open": 4.0,
-        "previous_settlement": 3.2863,
-        "trades": 3,
-        "variation_pct": 13.531236
-      },
-      "open_interest": 450.0,
-      "option_type": "call",
-      "settlement": 3.730977,
-      "source_url": "https://marketdata.mae.com.ar/",
-      "strike": 364.0,
-      "symbol": "SOJ.ROS/MAY27 364 C",
-      "underlying": "SOJ.ROS/MAY27",
-      "unit": "USD/t",
-      "volume": 22.0
     },
     {
       "as_of": "2026-12-02T00:00:00",
@@ -3481,35 +3278,6 @@
       "volume": 5.0
     },
     {
-      "as_of": "2026-12-01T00:00:00",
-      "ask": null,
-      "bid": null,
-      "currency": "USD",
-      "ingestion_method": "api",
-      "instrument_type": "option",
-      "last": 6.5,
-      "market_id": "A3",
-      "maturity_date": "2027-03-31",
-      "metadata": {
-        "high": 6.5,
-        "low": 6.5,
-        "maturity_date_precision": "contract_month_end_proxy",
-        "open": 6.5,
-        "previous_settlement": 6.708164,
-        "trades": 1,
-        "variation_pct": 9.829694
-      },
-      "open_interest": 35.0,
-      "option_type": "call",
-      "settlement": 7.367556,
-      "source_url": "https://marketdata.mae.com.ar/",
-      "strike": 220.0,
-      "symbol": "TRI.ROS/MAR27 220 C",
-      "underlying": "TRI.ROS/MAR27",
-      "unit": "USD/t",
-      "volume": 5.0
-    },
-    {
       "as_of": "2026-12-03T00:00:00",
       "ask": null,
       "bid": null,
@@ -3624,98 +3392,11 @@
       "underlying": "TRI.ROS/MAR27",
       "unit": "USD/t",
       "volume": 13.0
-    },
-    {
-      "as_of": "2026-12-01T00:00:00",
-      "ask": null,
-      "bid": null,
-      "currency": "USD",
-      "ingestion_method": "api",
-      "instrument_type": "option",
-      "last": 3.0,
-      "market_id": "A3",
-      "maturity_date": "2027-03-31",
-      "metadata": {
-        "high": 3.0,
-        "low": 3.0,
-        "maturity_date_precision": "contract_month_end_proxy",
-        "open": 3.0,
-        "previous_settlement": 2.256712,
-        "trades": 4,
-        "variation_pct": 12.396841
-      },
-      "open_interest": 16.0,
-      "option_type": "call",
-      "settlement": 2.536473,
-      "source_url": "https://marketdata.mae.com.ar/",
-      "strike": 236.0,
-      "symbol": "TRI.ROS/MAR27 236 C",
-      "underlying": "TRI.ROS/MAR27",
-      "unit": "USD/t",
-      "volume": 4.0
-    },
-    {
-      "as_of": "2026-12-01T00:00:00",
-      "ask": null,
-      "bid": null,
-      "currency": "USD",
-      "ingestion_method": "api",
-      "instrument_type": "option",
-      "last": 0.4,
-      "market_id": "A3",
-      "maturity_date": "2027-03-31",
-      "metadata": {
-        "high": 0.4,
-        "low": 0.4,
-        "maturity_date_precision": "contract_month_end_proxy",
-        "open": 0.4,
-        "previous_settlement": 0.409263,
-        "trades": 1,
-        "variation_pct": 15.203427
-      },
-      "open_interest": 0.0,
-      "option_type": "call",
-      "settlement": 0.471485,
-      "source_url": "https://marketdata.mae.com.ar/",
-      "strike": 256.0,
-      "symbol": "TRI.ROS/MAR27 256 C",
-      "underlying": "TRI.ROS/MAR27",
-      "unit": "USD/t",
-      "volume": 20.0
-    },
-    {
-      "as_of": "2026-12-01T00:00:00",
-      "ask": null,
-      "bid": null,
-      "currency": "USD",
-      "ingestion_method": "api",
-      "instrument_type": "option",
-      "last": 0.3,
-      "market_id": "A3",
-      "maturity_date": "2027-03-31",
-      "metadata": {
-        "high": 0.3,
-        "low": 0.3,
-        "maturity_date_precision": "contract_month_end_proxy",
-        "open": 0.3,
-        "previous_settlement": 0.278609,
-        "trades": 1,
-        "variation_pct": 15.684346
-      },
-      "open_interest": 1.0,
-      "option_type": "call",
-      "settlement": 0.322307,
-      "source_url": "https://marketdata.mae.com.ar/",
-      "strike": 260.0,
-      "symbol": "TRI.ROS/MAR27 260 C",
-      "underlying": "TRI.ROS/MAR27",
-      "unit": "USD/t",
-      "volume": 20.0
     }
   ],
   "latest_data_dates": {
     "a3_public": "2026-12-10T00:00:00",
-    "bcra": "2026-12-10"
+    "bcra": "2026-12-11"
   },
   "prices": [
     {
@@ -3724,14 +3405,14 @@
       "item": "Tipo de cambio BCRA EUR",
       "metadata": {
         "descripcion": "EURO",
-        "tipo_pase": 1.0791
+        "tipo_pase": 1.0774
       },
-      "observed_at": "2026-12-10",
+      "observed_at": "2026-12-11",
       "series_id": "FX_BCRA_EUR_ARS",
       "source": "bcra",
       "source_url": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
       "unit": "ARS/EUR",
-      "value": 1756.7748
+      "value": 1755.0846
     },
     {
       "currency": "ARS",
@@ -3741,12 +3422,12 @@
         "descripcion": "DOLAR E.E.U.U.",
         "tipo_pase": 0.0
       },
-      "observed_at": "2026-12-10",
+      "observed_at": "2026-12-11",
       "series_id": "FX_BCRA_USD_ARS",
       "source": "bcra",
       "source_url": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
       "unit": "ARS/USD",
-      "value": 1628.0
+      "value": 1629.0
     }
   ],
   "schema_version": 1
