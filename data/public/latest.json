@@ -3628,7 +3628,7 @@
   ],
   "latest_data_dates": {
     "a3_public": "2026-12-15T00:00:00",
-    "bcra": "2026-12-15"
+    "bcra": "2026-12-16"
   },
   "prices": [
     {
@@ -3637,14 +3637,14 @@
       "item": "Tipo de cambio BCRA EUR",
       "metadata": {
         "descripcion": "EURO",
-        "tipo_pase": 1.0775
+        "tipo_pase": 1.0666
       },
-      "observed_at": "2026-12-15",
+      "observed_at": "2026-12-16",
       "series_id": "FX_BCRA_EUR_ARS",
       "source": "bcra",
       "source_url": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
       "unit": "ARS/EUR",
-      "value": 1750.9375
+      "value": 1725.7588
     },
     {
       "currency": "ARS",
@@ -3654,12 +3654,12 @@
         "descripcion": "DOLAR E.E.U.U.",
         "tipo_pase": 0.0
       },
-      "observed_at": "2026-12-15",
+      "observed_at": "2026-12-16",
       "series_id": "FX_BCRA_USD_ARS",
       "source": "bcra",
       "source_url": "https://api.bcra.gob.ar/estadisticascambiarias/v1.0/Cotizaciones",
       "unit": "ARS/USD",
-      "value": 1625.0
+      "value": 1618.0
     }
   ],
   "schema_version": 1
